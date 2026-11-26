@@ -1,0 +1,67 @@
+
+/* MediCare Sync - Application Styles */
+
+/* Page layout */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Common page headings */
+.page-title {
+  color: var(--secondary);
+  font-size: 1.9rem;
+  font-weight: 800;
+  margin-bottom: 0.4rem;
+}
+
+.page-subtitle {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Common content spacing */
+.page-content {
+  width: min(100% - 40px, 1180px);
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+/* Empty states */
+.empty-state {
+  background: var(--surface);
+  border: 1px dashed var(--border);
+  border-radius: 16px;
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+/* Loading state */
+.loading-state {
+  min-height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--primary-dark);
+  font-weight: 700;
+}
+
+/* Smooth hover */
+button, a, .card, .doctor-card {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .page-content {
+    width: min(100% - 28px, 1180px);
+    padding: 1.25rem 0;
+  }
+
+  .page-title {
+    font-size: 1.5rem;
+  }
+}

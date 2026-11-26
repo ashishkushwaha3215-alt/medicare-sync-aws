@@ -1,0 +1,40 @@
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Uploads
+uploads/*
+!uploads/.gitkeep
+**/uploads/*
+!**/uploads/.gitkeep
+
+# Build files
+dist/
+build/
+**/dist/
+**/build/
+
+# Logs and system files
+*.log
+.DS_Store
+# Local diagnostic scripts
+backend/check-appointment-duplicates.js
+backend/check-doctors.js
+backend/fix-appointment-index.js
+
+# Local project structure notes
+backend/project-structure.txt
+frontend/frontend-structure.txt
+project-structure.txt
+backend/seed.js
+
+backend/checkDemoUsers.js
